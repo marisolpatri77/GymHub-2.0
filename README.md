@@ -78,7 +78,7 @@ Sitio web institucional para un gimnasio moderno, diseñado como parte de un tra
 
 ```bash
 1. Clonar el repositorio:
-   git clone https://github.com/tu-usuario/gymhub-2.0.git
+   git clone https://github.com/marisolpatri77/gymhub-2.0.git
 
 2. Abrir el archivo `index.html` en tu navegador
 ```
